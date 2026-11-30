@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "node index.js"
+    "test": "node index.js",
+      "start": "json-server --watch db.json --host 0.0.0.0 --port $PORT"
+
   },
   "keywords": [],
   "author": "",
